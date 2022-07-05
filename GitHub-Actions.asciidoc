@@ -1,0 +1,8 @@
+= GitHub Actions
+
+To make the system ready for a refactoring, it was necessary to add system tests to the static tests already present in the configuration.
+It was necessary to install Moodle (the entire application) and connect the instance to Apache.
+After that I had to configure Moodle to accept the data and respond to REST POSTs and GETs.
+
+A few comments to the commands I added to the configuration.
+
